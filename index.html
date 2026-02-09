@@ -1,0 +1,272 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bakelpv | Freshly Baked Goodness</title>
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <!-- Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Styles -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Header / Navbar -->
+    <header class="header">
+        <div class="container nav-container">
+            <a href="#" class="logo">Bakelpv</a>
+            
+            <nav class="navbar">
+                <ul class="nav-menu">
+                    <li class="nav-item"><a href="#" class="nav-link active">Home</a></li>
+                    <li class="nav-item"><a href="#story" class="nav-link">About Us</a></li>
+                    <li class="nav-item"><a href="#explore" class="nav-link">Products</a></li>
+                    <li class="nav-item"><a href="#blog" class="nav-link">Blog</a></li>
+                    <li class="nav-item"><a href="#contact" class="nav-link">Contact</a></li>
+                </ul>
+            </nav>
+
+            <div class="nav-actions">
+                <button class="icon-btn" aria-label="Search"><i class="fa-solid fa-magnifying-glass"></i></button>
+                <button class="icon-btn" aria-label="Cart"><i class="fa-solid fa-cart-shopping"></i></button>
+                <a href="#order" class="btn btn-primary nav-cta">Book a Table</a>
+                <button class="mobile-toggle" aria-label="Menu">
+                    <i class="fa-solid fa-bars"></i>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="container hero-container">
+            <div class="hero-content-left">
+                <p class="contact-info"><i class="fa-solid fa-envelope"></i> hello@bakelpv.com</p>
+                <p class="location-info"><i class="fa-solid fa-location-dot"></i> 123 Baker St.</p>
+            </div>
+            
+            <div class="hero-center">
+                <h1 class="hero-title">Freshly <span class="highlight">Baked</span> Goodness,<br>Every Day</h1>
+                <div class="hero-image-wrapper">
+                    <img src="public/img/Picsart_26-02-07_21-07-32-206.jpg.jpeg" alt="Stacked Chocolate Cookies" class="hero-img"> <!-- Placeholder for stacked cookies -->
+                </div>
+            </div>
+
+            <div class="hero-content-right">
+                <p class="hero-description">Indulge in our handcrafted treats made with love and the finest ingredients. Perfect for every moment.</p>
+                <a href="#shop" class="btn btn-yellow">Order Now</a>
+            </div>
+        </div>
+        
+        <div class="hero-wave">
+            <svg viewBox="0 0 1440 120" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <path d="M0 60L48 55C96 50 192 40 288 45C384 50 480 70 576 75C672 80 768 70 864 60C960 50 1056 40 1152 45C1248 50 1344 70 1392 80L1440 90V120H1392C1344 120 1248 120 1152 120C1056 120 960 120 864 120C768 120 672 120 576 120C480 120 384 120 288 120C192 120 96 120 48 120H0V60Z" fill="#FFF8E1"/>
+            </svg>
+        </div>
+    </section>
+
+    <!-- Explore Section -->
+    <section class="explore" id="explore">
+        <div class="container">
+            <div class="section-header">
+                <span class="badge">Explore</span>
+                <h2 class="section-title">Explore Our Delicious Creations</h2>
+            </div>
+
+            <div class="products-grid">
+                <!-- Card 1 -->
+                <div class="product-card card-pink">
+                    <div class="product-img">
+                         <img src="public/img/Picsart_26-02-07_21-09-14-417.jpg.jpeg" alt="Cupcakes">
+                    </div>
+                    <div class="product-info">
+                        <h3>Cupcakes</h3>
+                        <button class="arrow-btn"><i class="fa-solid fa-arrow-right"></i></button>
+                    </div>
+                </div>
+                <!-- Card 2 -->
+                <div class="product-card card-blue">
+                    <div class="product-img">
+                         <img src="public/img/Picsart_26-02-07_21-09-14-417.jpg.jpeg" alt="Peanut Cookies">
+                    </div>
+                    <div class="product-info">
+                        <h3>Peanut Cookies</h3>
+                        <button class="arrow-btn"><i class="fa-solid fa-arrow-right"></i></button>
+                    </div>
+                </div>
+                <!-- Card 3 -->
+                <div class="product-card card-orange">
+                    <div class="product-img">
+                         <img src="public/img/DONUTS-1-300x300.png" alt="Doughnuts">
+                    </div>
+                    <div class="product-info">
+                        <h3>Doughnuts</h3>
+                        <button class="arrow-btn"><i class="fa-solid fa-arrow-right"></i></button>
+                    </div>
+                </div>
+                <!-- Card 4 -->
+                <div class="product-card card-green">
+                    <div class="product-img">
+                         <img src="public/img/Picsart_26-02-07_21-09-14-417.jpg.jpeg" alt="Pastries">
+                    </div>
+                    <div class="product-info">
+                        <h3>Pastries</h3>
+                        <button class="arrow-btn"><i class="fa-solid fa-arrow-right"></i></button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Our Story Section -->
+    <section class="story" id="story">
+        <div class="container story-container">
+            <div class="story-content">
+                <h2 class="section-title">Our Story, <span class="badge-inline">Baked</span> with Love</h2>
+                <p>From our kitchen to your table, we believe in the magic of fresh ingredients and handmade recipes. Every treat is crafted with passion, bringing a smile to your face with every bite.</p>
+            </div>
+            <div class="story-decor">
+                <!-- Decorative elements via CSS or imgs -->
+                 <img src="public/img/Picsart_26-02-07_21-40-08-684.png" class="floating-cookie cookie-1" alt="">
+                 <img src="public/img/Picsart_26-02-07_21-39-13-145.png" class="floating-cookie cookie-2" alt="">
+            </div>
+        </div>
+    </section>
+
+    <!-- Crafted Menus Section -->
+    <section class="menu">
+        <div class="container menu-grid">
+            <div class="menu-categories">
+                <div class="menu-item active">
+                    <i class="fa-solid fa-cookie-bite"></i>
+                    <span>Appetizers</span>
+                </div>
+                <div class="menu-item">
+                    <i class="fa-solid fa-utensils"></i>
+                    <span>Main Courses</span>
+                </div>
+                <div class="menu-item">
+                    <i class="fa-solid fa-ice-cream"></i>
+                    <span>Desserts</span>
+                </div>
+                <div class="menu-item">
+                    <i class="fa-solid fa-mug-hot"></i>
+                    <span>Beverages</span>
+                </div>
+            </div>
+
+            <div class="menu-image">
+                <img src="public/img/DONUTS-1-300x300.png" alt="Featured Donut">
+            </div>
+
+            <div class="menu-details">
+                <h2 class="section-title">Crafted Menus for Every <span class="badge-dark">Moment</span></h2>
+                <p>Discover our curated selection of delights, perfect for any time of day.</p>
+                <div class="menu-list">
+                    <div class="menu-list-item">
+                        <h4>Glazed Delight</h4>
+                        <p>Soft, sweet, and perfect.</p>
+                    </div>
+                    <div class="menu-list-item">
+                        <h4>Choco Bomb</h4>
+                        <p>Explosion of chocolate.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Passion & Purpose Section -->
+    <section class="passion">
+        <div class="container passion-card">
+            <div class="passion-img">
+                <img src="public/img/Picsart_26-02-07_21-36-57-647.png" alt="Baker">
+            </div>
+            <div class="passion-content">
+                <h2 class="section-title">Baking with Passion & Purpose</h2>
+                <p>Our master bakers pour their heart into every creation, ensuring quality and taste that speaks for itself.</p>
+                <a href="#team" class="btn btn-yellow">Meet the Team</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Offers Section -->
+    <section class="offers">
+        <div class="container offers-grid">
+            <div class="offer-card offer-left">
+                <div class="offer-text">
+                    <h3>Sweet Deals,<br>Fresh Savings</h3>
+                    <a href="#" class="btn btn-dark-pill">View Deals</a>
+                </div>
+                <div class="offer-img">
+                    <img src="public/img/Picsart_26-02-07_21-07-32-206.jpg.jpeg" alt="Happy Customer">
+                </div>
+            </div>
+            <div class="offer-card offer-right">
+                <div class="discount-badge">10% OFF</div>
+                <h3>All Cakes<br>(Weekends)</h3>
+                <p>Celebrate with sweetness.</p>
+                <a href="#" class="btn btn-outline-dark">Order Cake</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section class="testimonials">
+        <div class="container">
+            <h2 class="section-title center">Sweet Words from Our Community</h2>
+            <div class="testimonials-grid">
+                <div class="testimonial-card">
+                    <div class="user-img-wrapper">
+                        <div class="user-img"></div> 
+                    </div>
+                    <p>"Absolutely delicious! The best bakery in town."</p>
+                    <strong>- Sarah J.</strong>
+                </div>
+                <div class="testimonial-card">
+                    <div class="user-img-wrapper">
+                        <div class="user-img"></div>
+                    </div>
+                    <p>"Their chocolate cookies are to die for!"</p>
+                    <strong>- Mike T.</strong>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container footer-content">
+            <div class="footer-logo">
+                <h2>Bakelpv</h2>
+                <p>Freshly baked everyday.</p>
+                <img src="public/img/Picsart_26-02-07_21-09-14-417.jpg.jpeg" alt="Cupcake" class="footer-cupcake">
+            </div>
+            <div class="footer-links">
+                <h3>Quick Links</h3>
+                <ul>
+                    <li><a href="#">Home</a></li>
+                    <li><a href="#">About</a></li>
+                    <li><a href="#">Menu</a></li>
+                </ul>
+            </div>
+            <div class="footer-contact">
+                <h3>Contact</h3>
+                <p>123 Baker St, Sweet City</p>
+                <p>hello@bakelpv.com</p>
+                <div class="social-icons">
+                    <a href="#"><i class="fa-brands fa-instagram"></i></a>
+                    <a href="#"><i class="fa-brands fa-facebook"></i></a>
+                    <a href="#"><i class="fa-brands fa-twitter"></i></a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
