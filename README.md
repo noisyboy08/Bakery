@@ -5,16 +5,16 @@
   <p>
     A fully responsive, high-end bakery experience built with Next.js 14 & Tailwind CSS.
     <br />
-    Desktop, tablet, and mobile friendly – ready to show as a portfolio project.
+    Desktop, tablet, and mobile friendly – perfect as a portfolio project.
   </p>
 
   <br />
 
-  <p>
-    <img src="public/img/full design sample.jpeg" alt="Bakelpv preview" width="700" />
-  </p>
-
-  <br />
+  <pre>
+╔═══════════════════════════════════════╗
+║   Freshly baked UI for every device   ║
+╚═══════════════════════════════════════╝
+  </pre>
 
   <p>
     <a href="#features"><b>Features</b></a> •
